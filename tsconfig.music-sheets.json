@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "noEmit": true,
+    "jsxImportSource": "music-jsx-compiler",
+    "paths": {
+      "music-jsx-compiler": ["./src/index.ts"],
+      "music-jsx-compiler/jsx-runtime": ["./src/jsx-runtime.ts"]
+    }
+  },
+  "include": ["src/**/*", "music-sheets/**/*"]
+}
